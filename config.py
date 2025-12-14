@@ -1,0 +1,1 @@
+DATABASE_URL = "postgresql://odoo16:odoo16@localhost:5432/backend_fastapi"
